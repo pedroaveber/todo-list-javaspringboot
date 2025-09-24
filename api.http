@@ -1,0 +1,37 @@
+@BaseUrl=http://localhost:3333
+
+###
+# @name CreateTask
+Post {{BaseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "title": "Arrumar o quarto",
+  "description": "Precisa ser feito ainda hoje pela manhã"
+}
+
+###
+# @name GetAllTasks
+Get {{BaseUrl}}/tasks
+
+###
+# @name GetTaskById
+Get {{BaseUrl}}/tasks/336adcab-5096-4444-ad2e-b8a4adcdb629
+
+###
+# @name CompleteTask
+Patch {{BaseUrl}}/tasks/336adcab-5096-4444-ad2e-b8a4adcdb629/complete
+
+###
+# @name UpdateTask
+Put {{BaseUrl}}/tasks/336adcab-5096-4444-ad2e-b8a4adcdb629
+Content-Type: application/json
+
+{
+  "title": "Arrumar o quarto",
+  "description": "Precisa ser feito ainda hoje pela manhã!!"
+}
+
+###
+# @name DeleteTaskById
+Delete {{BaseUrl}}/tasks/336adcab-5096-4444-ad2e-b8a4adcdb629
